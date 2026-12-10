@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="670" viewBox="0 0 1600 670" role="img" aria-labelledby="title desc">
+    <title id="title">Aftercare 售后工单 Agent 项目介绍</title><desc id="desc">受理与研判 · 异步处理 · 失败恢复 · 人工采纳。右侧为工作流程示意，实际操作界面在README下方。</desc>
+    <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0v40" fill="none" stroke="#C9DADD" stroke-width=".7"/></pattern></defs>
+    <rect width="1600" height="670" rx="18" fill="#EEF5F0"/>
+    <rect x="795" y="0" width="805" height="670" fill="url(#grid)" opacity=".45"/>
+    <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Arial, sans-serif">
+    <rect x="76" y="75" width="44" height="44" rx="10" fill="#286857"/>
+    <path d="M88 97h20m-10-10v20" stroke="white" stroke-width="3"/>
+    <text x="138" y="106" font-size="27" font-weight="700" fill="#183F39">Aftercare 售后工单 Agent</text>
+    <text x="76" y="244" font-size="49" font-weight="750" fill="#183F39">从故障描述，到处理建议。</text>
+    <text x="76" y="318" font-size="28" fill="#3C5966">让工单处理过程看得见。</text>
+    <text x="76" y="366" font-size="25" fill="#536D76">缺什么先追问，做过什么不重复建议。</text>
+    <path d="M76 430h630" stroke="#BDCED3"/>
+    <text x="76" y="478" font-size="23" fill="#286857">Python · FastAPI · LangGraph</text>
+    <text x="76" y="521" font-size="21" fill="#536D76">独立前后端 / 本地无密钥演示 / 测试与评测公开</text>
+    <rect x="850" y="114" width="650" height="116" rx="12" fill="white" stroke="#CBD9DD"/>
+        <rect x="850" y="114" width="7" height="116" rx="3" fill="#286857"/>
+        <text x="880" y="144" font-size="17" fill="#286857">受理</text>
+        <text x="880" y="178" font-size="26" font-weight="700" fill="#183F39">描述问题 / 补充缺项</text>
+        <text x="880" y="208" font-size="19" fill="#536D76">保存工单和事件，页面不用等待模型</text><path d="M1175 234v18m-7-7 7 7 7-7" fill="none" stroke="#286857" stroke-width="2"/><rect x="850" y="260" width="650" height="116" rx="12" fill="white" stroke="#CBD9DD"/>
+        <rect x="850" y="260" width="7" height="116" rx="3" fill="#286857"/>
+        <text x="880" y="290" font-size="17" fill="#286857">研判</text>
+        <text x="880" y="324" font-size="26" font-weight="700" fill="#183F39">查适用资料 / 选择建议</text>
+        <text x="880" y="354" font-size="19" fill="#536D76">已确认检查写入事实，更新产生新版本</text><path d="M1175 380v18m-7-7 7 7 7-7" fill="none" stroke="#286857" stroke-width="2"/><rect x="850" y="406" width="650" height="116" rx="12" fill="white" stroke="#CBD9DD"/>
+        <rect x="850" y="406" width="7" height="116" rx="3" fill="#286857"/>
+        <text x="880" y="436" font-size="17" fill="#286857">确认与恢复</text>
+        <text x="880" y="470" font-size="26" font-weight="700" fill="#183F39">客服采纳 / 按版本写回</text>
+        <text x="880" y="500" font-size="19" fill="#536D76">重复事件去重，不确定调用不自动重发</text>
+    <text x="76" y="620" font-size="17" fill="#637C85">开源工程示例 · 右侧为业务流程示意，实际运行截图见下方</text>
+    </g></svg>
