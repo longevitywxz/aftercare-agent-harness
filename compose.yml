@@ -1,0 +1,45 @@
+services:
+  api:
+    build: .
+    environment:
+      HMX_MODEL_MODE: "demo"
+      HMX_WORKFLOW_VARIANT: "two"
+      HMX_DATABASE_URL: "sqlite:////srv/app/data/workorders.sqlite"
+      HMX_JWT_SECRET: "${APP_JWT_SECRET:?Set a random APP_JWT_SECRET}"
+      HMX_PASSWORD: "${DEMO_PASSWORD:?Set DEMO_PASSWORD}"
+      HMX_PROVIDER_REQUESTS_ALLOWED: "false"
+    volumes:
+      - app-data:/srv/app/data
+      - app-storage:/srv/app/storage
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    restart: unless-stopped
+  web:
+    build: frontend
+    ports: ["127.0.0.1:5174:80"]
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+  worker:
+    build: .
+    command: ["python", "-m", "backend.worker", "--serve"]
+    environment:
+      HMX_MODEL_MODE: "demo"
+      HMX_WORKFLOW_VARIANT: "two"
+      HMX_DATABASE_URL: "sqlite:////srv/app/data/workorders.sqlite"
+      HMX_JWT_SECRET: "${APP_JWT_SECRET:?Set a random APP_JWT_SECRET}"
+      HMX_PASSWORD: "${DEMO_PASSWORD:?Set DEMO_PASSWORD}"
+      HMX_PROVIDER_REQUESTS_ALLOWED: "false"
+    volumes:
+      - app-data:/srv/app/data
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+volumes:
+  app-data:
+  app-storage:

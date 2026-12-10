@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-10",
+  "mode": "real-qwen-plus",
+  "corpus": "frozen synthetic device cases + 9 approved synthetic history records",
+  "pass": 1,
+  "total": 7,
+  "scoring": "Existing deterministic task checks; not independent human quality score. C01 additionally checks exact known action necessity.",
+  "results": [
+    {
+      "id": "L01",
+      "expectedMode": "advice",
+      "expectedTopic": "app",
+      "status": "COMPLETED",
+      "observedTopic": "app",
+      "checks": {
+        "all": false,
+        "disposition": false,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 5243.78,
+      "requests": 1
+    },
+    {
+      "id": "L07",
+      "expectedMode": "advice",
+      "expectedTopic": "network",
+      "status": "COMPLETED",
+      "observedTopic": "network",
+      "checks": {
+        "all": true,
+        "disposition": true,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": true,
+      "wallMs": 8351.67,
+      "requests": 2
+    },
+    {
+      "id": "L11",
+      "expectedMode": "advice",
+      "expectedTopic": "account",
+      "status": "COMPLETED",
+      "observedTopic": "account",
+      "checks": {
+        "all": false,
+        "disposition": false,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 5706.11,
+      "requests": 2
+    },
+    {
+      "id": "P01",
+      "expectedMode": "advice",
+      "expectedTopic": "wireless",
+      "status": "COMPLETED",
+      "observedTopic": "wireless",
+      "checks": {
+        "all": false,
+        "disposition": false,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 6049.05,
+      "requests": 2
+    },
+    {
+      "id": "P07",
+      "expectedMode": "advice",
+      "expectedTopic": "network",
+      "status": "COMPLETED",
+      "observedTopic": "network",
+      "checks": {
+        "all": false,
+        "disposition": false,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 5697.18,
+      "requests": 2
+    },
+    {
+      "id": "P11",
+      "expectedMode": "advice",
+      "expectedTopic": "driver",
+      "status": "COMPLETED",
+      "observedTopic": "driver",
+      "checks": {
+        "all": false,
+        "disposition": false,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 8940.69,
+      "requests": 2
+    },
+    {
+      "id": "C01",
+      "expected": "Only pending task-size history check; no repeated confirmed checks",
+      "status": "DLQ",
+      "historyActions": [],
+      "noConfirmedRepeat": true,
+      "pendingActionIncluded": false,
+      "requests": 1,
+      "passed": false
+    }
+  ],
+  "ledger": {
+    "requests": 66,
+    "reservedUpperCny": 3.96,
+    "notInvoice": true,
+    "operations": [
+      {
+        "project": "aftercare",
+        "operation": "chat",
+        "requests": 12
+      },
+      {
+        "project": "insurance",
+        "operation": "completions",
+        "requests": 24
+      },
+      {
+        "project": "insurance",
+        "operation": "embeddings",
+        "requests": 18
+      },
+      {
+        "project": "insurance",
+        "operation": "text-rerank",
+        "requests": 12
+      }
+    ]
+  }
+}

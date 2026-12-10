@@ -1,0 +1,954 @@
+{
+  "summary": {
+    "kind": "exhaustive-deterministic-policy",
+    "cases": 64,
+    "redundantActionsBefore": 48,
+    "redundantActionsAfter": 0,
+    "pendingProposalsPreserved": true,
+    "modelCalls": 0,
+    "limits": "3 known approved action identities; user confirms facts explicitly. No automatic natural-language fact extraction, omission repair or model quality claim."
+  },
+  "cases": [
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "pending",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "pending",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "pending"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [],
+      "accepted": [],
+      "redundantBefore": 0,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。"
+      ],
+      "accepted": [],
+      "redundantBefore": 1,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 2,
+      "redundantAfter": 0
+    },
+    {
+      "confirmed": {
+        "tray_size": "confirmed",
+        "actual_paper": "confirmed",
+        "job_size": "confirmed"
+      },
+      "proposed": [
+        "核对打印机纸盒菜单中的纸张尺寸设置。",
+        "核对纸盒实际装入的纸张尺寸。",
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "accepted": [],
+      "redundantBefore": 3,
+      "redundantAfter": 0
+    }
+  ]
+}

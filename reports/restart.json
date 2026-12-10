@@ -1,0 +1,13 @@
+{
+  "processRestart": true,
+  "persistedVersion": 2,
+  "persistedChecks": {
+    "actual_paper": "confirmed",
+    "job_size": "pending",
+    "tray_size": "pending"
+  },
+  "persistedAnalysisStatus": "COMPLETED",
+  "mode": "demo",
+  "network": "loopback",
+  "paidCalls": 0
+}

@@ -1,0 +1,226 @@
+{
+  "snapshot_date": "2026-12-10",
+  "files_before_release_changes": [
+    {
+      "file": "backend/config.py",
+      "sha256": "5a9fbb6afaf32dbc970b0a682432c88f4e5a8b86754ab428f2f44e08ad0bebe4"
+    },
+    {
+      "file": "backend/contracts.py",
+      "sha256": "61cde6308ec8418c0bba5c723dd465d42335bebe27c823acdf4f01e3e5893ccb"
+    },
+    {
+      "file": "backend/db.py",
+      "sha256": "945dcab845975bfb40da6ce57113a833b39f9092961db1b082d77ef6eaf58fe7"
+    },
+    {
+      "file": "backend/main.py",
+      "sha256": "14fd96d857f50f21ff80481c7665ce788527443d3b48118881fb8c375dc70cba"
+    },
+    {
+      "file": "backend/worker.py",
+      "sha256": "d8f5ff6ddc98b93d76be64a28c97b72526b20aabcda1b6d6b920e18181976fe8"
+    },
+    {
+      "file": "backend/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "backend/agents/devices.py",
+      "sha256": "90696b17e2326e21ad3efe3131393d7800dc440d0d32361a58f14b65a825e1c4"
+    },
+    {
+      "file": "backend/agents/multidevice.py",
+      "sha256": "75baf3bb4b767d3fb87da3b6a66c4245d1363bd72dcbe6cadeb4286e84c6f859"
+    },
+    {
+      "file": "backend/agents/workflow.py",
+      "sha256": "557ddb82cd32a81e61a6af341b98491284391202599193b4755fa0e42c5b5693"
+    },
+    {
+      "file": "backend/agents/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "backend/analysis/runtime.py",
+      "sha256": "0198aeffca947aaf6d0ced9636383e0363a3c938176244b6b485c6acbc243d32"
+    },
+    {
+      "file": "backend/analysis/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "backend/auth/router.py",
+      "sha256": "ffbc2dd183ef804ffa41a6bbe32c75d1322d8b87226682f0451e8494ec8994c9"
+    },
+    {
+      "file": "backend/auth/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "backend/infra/providers.py",
+      "sha256": "ec2ae285a77a0acb1abbdc62d6fca3cce8626a0bac2f572fe11a8c0700f728de"
+    },
+    {
+      "file": "backend/infra/queueing.py",
+      "sha256": "acefa0b37904cac773dea65ef575f46ad8ebe15586e420120952c2cdf2071107"
+    },
+    {
+      "file": "backend/infra/retrieval.py",
+      "sha256": "dce83b02bf013dc3fa01acb24ac031f9d570f7c7d2046edbc76923b52d39e56f"
+    },
+    {
+      "file": "backend/infra/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "backend/knowledge/paper_memory.py",
+      "sha256": "a8483d77ac6851d17d01a4bace137a5904a1d5d4dd63fe037de7ebf1aa4d0169"
+    },
+    {
+      "file": "backend/knowledge/router.py",
+      "sha256": "b3481a799b0457573348f43918d86632330b1888d63877ce884dcc7a4ae1dc5f"
+    },
+    {
+      "file": "backend/knowledge/service.py",
+      "sha256": "452aba8a626973ee700c26e0d782ccf081abb6b03caf87dd8844b0dda87484c2"
+    },
+    {
+      "file": "backend/knowledge/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "backend/tickets/router.py",
+      "sha256": "2659dc9714a89f73f62c2ae746e3d8cf2ea0a95b3bd5e6c6e068d9e2e043897e"
+    },
+    {
+      "file": "backend/tickets/service.py",
+      "sha256": "fd0698befcb5dc5ede7a9208e07c2a40df430fce299ac6d300c1787e512e1d2f"
+    },
+    {
+      "file": "backend/tickets/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "tests/test_adapters.py",
+      "sha256": "852c2ab61a71ca2c5e0ed8db9d0bd552c959bd5fbf5c636cca536c9b8aec9da7"
+    },
+    {
+      "file": "tests/test_audit_regressions.py",
+      "sha256": "c036e24a1f06c55b49b83aa4ed0621d0c2e7b5f9c17ec5136b7ee3e479187037"
+    },
+    {
+      "file": "tests/test_device_rules_v2.py",
+      "sha256": "2043666e252be9a45ac191c3228c5e0485d346f6ca248e7ed536d8124dcbab90"
+    },
+    {
+      "file": "tests/test_multidevice.py",
+      "sha256": "faec6f89b8e8988213409147192e05556e0b2fac6687b0b725dbca36122c78c2"
+    },
+    {
+      "file": "tests/test_paper_memory.py",
+      "sha256": "a9eed45659728066c60d3b1af98c9ed86fc205a9d19a0e765028bb1ae5d21bc0"
+    },
+    {
+      "file": "tests/test_recovery.py",
+      "sha256": "c354e0552717f3927f9b3d1a347294ef53a7f1f0b74598c4359dcc06626f737b"
+    },
+    {
+      "file": "tests/test_workflow.py",
+      "sha256": "7c9fc9b0b54fbd84b865726737b879a7045b17ca3ce16a2582654dad35e706fe"
+    },
+    {
+      "file": "evaluation/api_smoke.py",
+      "sha256": "e3f74a060f5042f6de83f3213dc8ffd7bb3d0ab881e466df2ccc6f3c86a7bfcc"
+    },
+    {
+      "file": "evaluation/bridge.py",
+      "sha256": "447a894a33a4e8a269a351cfeeab76a3cad7e321238a88479aaed631c8857b4d"
+    },
+    {
+      "file": "evaluation/compare_devices.py",
+      "sha256": "e4f8c56d5c05177cf0586ecec0e1fd030b37e543eaf90c0a910534631763634d"
+    },
+    {
+      "file": "evaluation/device_cases.json",
+      "sha256": "7afc59689c65ec4e52e82c98133f8b4b7efd6415814ba57a269724ad46ae5834"
+    },
+    {
+      "file": "evaluation/device_cases_v2.json",
+      "sha256": "a386c419da5a43b9c7fc0518f4900086225970281aab6707b57b27e2a49a2c81"
+    },
+    {
+      "file": "evaluation/freeze_devices.py",
+      "sha256": "627efdcc474cec5a59d4b6f44e8fa928cd4405d2ef7b7a3c42a22fcbb2b8f64b"
+    },
+    {
+      "file": "evaluation/freeze_v2.py",
+      "sha256": "f0c74b60bde491c6590ae053f72fba29c63f72cb5ba2265c985669e61f4559fc"
+    },
+    {
+      "file": "evaluation/ledger.py",
+      "sha256": "b6d11298bd57f5a6bb088d1452ca2e500c0a0a7fa9cbb30f726172ba0075ffb8"
+    },
+    {
+      "file": "evaluation/paper_memory.py",
+      "sha256": "2abef68bcbfbf97cd7f249cd6847056c1314503f9254f966255b4026c45e4d36"
+    },
+    {
+      "file": "evaluation/paper_memory_cases.json",
+      "sha256": "3dea10df962eb5ed8979876557b88684f551bf268917797d30fc6cb9963805c7"
+    },
+    {
+      "file": "evaluation/paper_memory_holdout.json",
+      "sha256": "77443f6273fd1abbc784ef57a5ec10161c9f2895d015a1eb4f80b1defd2d6009"
+    },
+    {
+      "file": "evaluation/paper_memory_order_check.py",
+      "sha256": "78082dc94b3fa1c3ecd74492338a90484dcfb3fec00291666bc64fceb54d1140"
+    },
+    {
+      "file": "evaluation/paper_memory_scale_48.json",
+      "sha256": "ce3b35462ab37b5306e97cebb0fc9e91e15e16aa7ae1caba8ea0242e3d1c60ee"
+    },
+    {
+      "file": "evaluation/paper_memory_scale_report.py",
+      "sha256": "b99e62c65a3da4a901fd0943305154cffb1596059f661c03c95b4661298d2d3c"
+    },
+    {
+      "file": "evaluation/report_devices.py",
+      "sha256": "c4c20d37792542e0ef35fb4c777cbf368a772bd00e67aedb01eecdc62e1ab59f"
+    },
+    {
+      "file": "evaluation/report_v2.py",
+      "sha256": "d5acf2c09c4e5f414034343a0b662f7558fad843f457c7dc9a5eb51773c3ee9e"
+    },
+    {
+      "file": "evaluation/retrieval_v2.py",
+      "sha256": "5e88cc4a4723f7198128acb72f56b5d5f47fdee511f7175e33a58acf7d54935c"
+    },
+    {
+      "file": "evaluation/runner.py",
+      "sha256": "a2d9559de45115e5db825877936dda35fc1b45c528ecd1013546c91cb69171b4"
+    },
+    {
+      "file": "evaluation/targeted.py",
+      "sha256": "8779a7822a6d27761a6ef511f36049170b81ed2386d0b608225c403128a6ffc0"
+    },
+    {
+      "file": "evaluation/transport.py",
+      "sha256": "d80ba50ace8d53b8de81ff465d76747b3e6d0b7376a8c4f66cba3fdd15ef2752"
+    },
+    {
+      "file": "evaluation/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "excluded": [
+    "credentials",
+    "databases",
+    "raw model logs",
+    "course implementation",
+    "course UI",
+    "commercial PDFs",
+    "old git history"
+  ]
+}

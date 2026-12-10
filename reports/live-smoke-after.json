@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-10",
+  "mode": "real-qwen-plus",
+  "corpus": "frozen synthetic device cases + 9 approved synthetic history records",
+  "pass": 5,
+  "total": 7,
+  "scoring": "Existing deterministic task checks; not independent human quality score. C01 additionally checks exact known action necessity.",
+  "results": [
+    {
+      "id": "L01",
+      "expectedMode": "advice",
+      "expectedTopic": "app",
+      "status": "COMPLETED",
+      "observedTopic": "app",
+      "checks": {
+        "all": true,
+        "disposition": true,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": true,
+      "wallMs": 5773.26,
+      "requests": 1
+    },
+    {
+      "id": "L07",
+      "expectedMode": "advice",
+      "expectedTopic": "network",
+      "status": "COMPLETED",
+      "observedTopic": "network",
+      "checks": {
+        "all": true,
+        "disposition": true,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": true,
+      "wallMs": 7442.01,
+      "requests": 2
+    },
+    {
+      "id": "L11",
+      "expectedMode": "advice",
+      "expectedTopic": "account",
+      "status": "COMPLETED",
+      "observedTopic": "account",
+      "checks": {
+        "all": false,
+        "disposition": false,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 9620.46,
+      "requests": 2
+    },
+    {
+      "id": "P01",
+      "expectedMode": "advice",
+      "expectedTopic": "wireless",
+      "status": "COMPLETED",
+      "observedTopic": "wireless",
+      "checks": {
+        "all": true,
+        "disposition": true,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": true,
+      "wallMs": 6117.57,
+      "requests": 2
+    },
+    {
+      "id": "P07",
+      "expectedMode": "advice",
+      "expectedTopic": "network",
+      "status": "COMPLETED",
+      "observedTopic": "network",
+      "checks": {
+        "all": true,
+        "disposition": true,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": true,
+        "supportedSteps": true
+      },
+      "passed": true,
+      "wallMs": 5632.8,
+      "requests": 2
+    },
+    {
+      "id": "P11",
+      "expectedMode": "advice",
+      "expectedTopic": "driver",
+      "status": "COMPLETED",
+      "observedTopic": "network",
+      "checks": {
+        "all": false,
+        "disposition": true,
+        "referenceHit": true,
+        "scope": true,
+        "missing": true,
+        "firstTurn": true,
+        "topic": false,
+        "supportedSteps": true
+      },
+      "passed": false,
+      "wallMs": 5954.39,
+      "requests": 2
+    },
+    {
+      "id": "C01",
+      "expected": "Only pending task-size history check; no repeated confirmed checks",
+      "status": "COMPLETED",
+      "historyActions": [
+        "核对打印窗口里本次打印任务的纸张尺寸。"
+      ],
+      "noConfirmedRepeat": true,
+      "pendingActionIncluded": true,
+      "requests": 1,
+      "passed": true
+    }
+  ],
+  "ledger": {
+    "requests": 78,
+    "reservedUpperCny": 4.68,
+    "notInvoice": true,
+    "operations": [
+      {
+        "project": "aftercare",
+        "operation": "chat",
+        "requests": 24
+      },
+      {
+        "project": "insurance",
+        "operation": "completions",
+        "requests": 24
+      },
+      {
+        "project": "insurance",
+        "operation": "embeddings",
+        "requests": 18
+      },
+      {
+        "project": "insurance",
+        "operation": "text-rerank",
+        "requests": 12
+      }
+    ]
+  }
+}

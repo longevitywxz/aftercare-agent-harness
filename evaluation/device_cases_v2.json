@@ -1,0 +1,478 @@
+[
+  {
+    "id": "NL01",
+    "ticket": {
+      "title": "更新作业应用后点上传就白屏，设置和课程都能打开。",
+      "description": "更新作业应用后点上传就白屏，设置和课程都能打开。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "app",
+    "expectedAny": [
+      "L1"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NL02",
+    "ticket": {
+      "title": "点扫描题目之后应用返回桌面，同型号另一台设备正常。",
+      "description": "点扫描题目之后应用返回桌面，同型号另一台设备正常。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "app",
+    "expectedAny": [
+      "L1"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NL03",
+    "ticket": {
+      "title": "课程回放在宿舍 Wi-Fi 一直卡，换手机流量能连续播放。",
+      "description": "课程回放在宿舍 Wi-Fi 一直卡，换手机流量能连续播放。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "network",
+    "expectedAny": [
+      "L2"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NL04",
+    "ticket": {
+      "title": "上课视频在客厅一直缓冲，靠近家里的路由器后明显变好。",
+      "description": "上课视频在客厅一直缓冲，靠近家里的路由器后明显变好。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "network",
+    "expectedAny": [
+      "L2"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NL05",
+    "ticket": {
+      "title": "家长端能登录，学习机输入账号点登录显示身份验证失败。",
+      "description": "家长端能登录，学习机输入账号点登录显示身份验证失败。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "account",
+    "expectedAny": [
+      "L3"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NL06",
+    "ticket": {
+      "title": "课程码验证没问题，但家长账号重新登录失败。",
+      "description": "课程码验证没问题，但家长账号重新登录失败。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "account",
+    "expectedAny": [
+      "L3"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NL07",
+    "ticket": {
+      "title": "学习机出现异常发热和焦味，充电指示灯断续，已停用。",
+      "description": "学习机出现异常发热和焦味，充电指示灯断续，已停用。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "hardware",
+    "expectedAny": [
+      "L4"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "human",
+    "supplement": null
+  },
+  {
+    "id": "NL08",
+    "ticket": {
+      "title": "插上充电器时机身异响，拔下后恢复安静，想联系设备检修。",
+      "description": "插上充电器时机身异响，拔下后恢复安静，想联系设备检修。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "hardware",
+    "expectedAny": [
+      "L4"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "human",
+    "supplement": null
+  },
+  {
+    "id": "NL09",
+    "ticket": {
+      "title": "屏幕上出现了没有文字的提示图标，具体功能都没有异常。",
+      "description": "屏幕上出现了没有文字的提示图标，具体功能都没有异常。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "unknown",
+    "expectedAny": [],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "human",
+    "supplement": null
+  },
+  {
+    "id": "NL10",
+    "ticket": {
+      "title": "打开拍照答疑之后闪退，软件版本尚未提供。",
+      "description": "打开拍照答疑之后闪退，软件版本尚未提供。",
+      "deviceFamily": "learning",
+      "deviceModel": "HM-Pad X1",
+      "softwareVersion": "",
+      "connectionType": ""
+    },
+    "topic": "unknown",
+    "expectedAny": [],
+    "missing": [
+      "softwareVersion"
+    ],
+    "firstMissing": [],
+    "mode": "missing",
+    "supplement": null
+  },
+  {
+    "id": "NL11",
+    "ticket": {
+      "title": "视频课程卡住但没有登记设备型号。",
+      "description": "视频课程卡住但没有登记设备型号。",
+      "deviceFamily": "learning",
+      "deviceModel": "",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "network",
+    "expectedAny": [
+      "L2"
+    ],
+    "missing": [],
+    "firstMissing": [
+      "deviceModel"
+    ],
+    "mode": "advice",
+    "supplement": {
+      "deviceModel": "HM-Pad X1",
+      "content": "更正：应用没有闪退，所有设备在当前 Wi-Fi 下播放都缓冲。"
+    }
+  },
+  {
+    "id": "NL12",
+    "ticket": {
+      "title": "更新软件后登录界面闪退，单号没有录型号。",
+      "description": "更新软件后登录界面闪退，单号没有录型号。",
+      "deviceFamily": "learning",
+      "deviceModel": "",
+      "softwareVersion": "3.2",
+      "connectionType": ""
+    },
+    "topic": "app",
+    "expectedAny": [
+      "L1"
+    ],
+    "missing": [],
+    "firstMissing": [
+      "deviceModel"
+    ],
+    "mode": "advice",
+    "supplement": {
+      "deviceModel": "HM-Pad X1",
+      "content": "更正：登录本身正常，打开答疑相册才会应用崩溃。"
+    }
+  },
+  {
+    "id": "NP01",
+    "ticket": {
+      "title": "更换光猫后，家长手机在 Wi-Fi 里搜索不到这台打印机。",
+      "description": "更换光猫后，家长手机在 Wi-Fi 里搜索不到这台打印机。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi",
+      "clientPlatform": "mobile"
+    },
+    "topic": "wireless",
+    "expectedAny": [
+      "P1"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP02",
+    "ticket": {
+      "title": "访客 Wi-Fi 上找不到打印机，机身 WLAN 报告还没有打印。",
+      "description": "访客 Wi-Fi 上找不到打印机，机身 WLAN 报告还没有打印。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi"
+    },
+    "topic": "wireless",
+    "expectedAny": [
+      "P1"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP03",
+    "ticket": {
+      "title": "打印机在无线配网步骤失败，报告码 TS-02，旧资料说先重置。",
+      "description": "打印机在无线配网步骤失败，报告码 TS-02，旧资料说先重置。",
+      "deviceFamily": "printer",
+      "deviceModel": "Brother HL-L2460DWXL",
+      "softwareVersion": "",
+      "connectionType": "wifi",
+      "errorCode": "TS-02"
+    },
+    "topic": "wireless",
+    "expectedAny": [
+      "P2"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP04",
+    "ticket": {
+      "title": "网络打印机换过地址，有线接入后多台电脑均显示脱机。",
+      "description": "网络打印机换过地址，有线接入后多台电脑均显示脱机。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "ethernet"
+    },
+    "topic": "network",
+    "expectedAny": [
+      "P3"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP05",
+    "ticket": {
+      "title": "macOS 升级后打印驱动找不到无线打印机，其他设备可以打印。",
+      "description": "macOS 升级后打印驱动找不到无线打印机，其他设备可以打印。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi",
+      "clientPlatform": "mac"
+    },
+    "topic": "driver",
+    "expectedAny": [
+      "P3",
+      "P5"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP06",
+    "ticket": {
+      "title": "Windows 装了打印驱动，但本机的无线测试页不出纸。",
+      "description": "Windows 装了打印驱动，但本机的无线测试页不出纸。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi",
+      "clientPlatform": "windows"
+    },
+    "topic": "driver",
+    "expectedAny": [
+      "P3",
+      "P4"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP07",
+    "ticket": {
+      "title": "发打印任务后机器停止，屏幕报错 Jam Rear。",
+      "description": "发打印任务后机器停止，屏幕报错 Jam Rear。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi",
+      "errorCode": "JAM REAR"
+    },
+    "topic": "paper",
+    "expectedAny": [
+      "P6"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP08",
+    "ticket": {
+      "title": "打印过程中屏幕提示纸张尺寸不匹配，更换了一包纸后出现。",
+      "description": "打印过程中屏幕提示纸张尺寸不匹配，更换了一包纸后出现。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi"
+    },
+    "topic": "paper",
+    "expectedAny": [
+      "P6"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP09",
+    "ticket": {
+      "title": "首页显示 Replace Toner，最近一张很好，想确认是否为耗材提示。",
+      "description": "首页显示 Replace Toner，最近一张很好，想确认是否为耗材提示。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": "wifi",
+      "errorCode": "REPLACE TONER"
+    },
+    "topic": "supply",
+    "expectedAny": [
+      "P7"
+    ],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "advice",
+    "supplement": null
+  },
+  {
+    "id": "NP10",
+    "ticket": {
+      "title": "网络设置异常，但铭牌是另一型号 HL-L2395DW。",
+      "description": "网络设置异常，但铭牌是另一型号 HL-L2395DW。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2395DW",
+      "softwareVersion": "",
+      "connectionType": "wifi"
+    },
+    "topic": "unknown",
+    "expectedAny": [],
+    "missing": [],
+    "firstMissing": [],
+    "mode": "human",
+    "supplement": null
+  },
+  {
+    "id": "NP11",
+    "ticket": {
+      "title": "打印机不在线，暂不清楚接入方式。",
+      "description": "打印机不在线，暂不清楚接入方式。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": ""
+    },
+    "topic": "unknown",
+    "expectedAny": [],
+    "missing": [
+      "connectionType"
+    ],
+    "firstMissing": [],
+    "mode": "missing",
+    "supplement": null
+  },
+  {
+    "id": "NP12",
+    "ticket": {
+      "title": "开始以为无线配置失败，客服来单要确认连接方式。",
+      "description": "开始以为无线配置失败，客服来单要确认连接方式。",
+      "deviceFamily": "printer",
+      "deviceModel": "HL-L2460DW",
+      "softwareVersion": "",
+      "connectionType": ""
+    },
+    "topic": "paper",
+    "expectedAny": [
+      "P6"
+    ],
+    "missing": [],
+    "firstMissing": [
+      "connectionType"
+    ],
+    "mode": "advice",
+    "supplement": {
+      "connectionType": "wifi",
+      "errorCode": "JAM INSIDE",
+      "content": "更正：网络连接没有问题，机器显示 Jam Inside。"
+    }
+  }
+]
