@@ -39,7 +39,7 @@ python -m evaluation.live_smoke --help
 ```
 
 真实模型需配置 HMX_MODEL_KEY，运行 `python -m evaluation.live_smoke --execute`，最多 20 次请求，输出在不提交的 `runs/`。首次调用先建立独占账本，已有账本拒绝启动。当前代码验证修改后版本，修改前结果作为固定历史记录保留。
-默认 Compose 用 SQLite，不包含完整 Kafka/MySQL/Milvus 集群。本机 Docker 引擎未运行；GitHub Actions 的构建结果单独查看。
+默认 Compose 用 SQLite，不包含完整 Kafka/MySQL/Milvus 集群。本机引擎未运行；GitHub Linux CI 已完成镜像构建、启动和健康检查。
 
 ## 指标速查
 
@@ -47,3 +47,8 @@ python -m evaluation.live_smoke --help
 分类准确率只看类别；Recall@k 看相关材料能否进入候选；来源正确不代表建议必要。
 Trace 中的调用次数、耗时和失败阶段帮助排障，不是回答质量得分。
 全局两项目真实请求共 78 次，预留上限 4.68 元，并非供应商实际账单，见 [账本摘要](../reports/budget-20261210.json)。
+
+## 开源验证
+
+pytest 69项通过；干净GitHub Linux环境通过，包含Milvus SDK适配测试。测试数量不是独立模型业务题数量。
+[GitHub Linux 实际运行](https://github.com/longevitywxz/aftercare-agent-harness/actions/runs/48537803612)测试与容器检查均成功，验证提交为`b6227c11c2b208aa553d63fc7464362e3e5846d2`。后续仅更新文档和结果记录。

@@ -1,0 +1,21 @@
+{
+  "repository": "https://github.com/longevitywxz/aftercare-agent-harness",
+  "head": "b6227c11c2b208aa553d63fc7464362e3e5846d2",
+  "workflowRun": "https://github.com/longevitywxz/aftercare-agent-harness/actions/runs/48537803612",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "name": "test",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/longevitywxz/aftercare-agent-harness/actions/runs/48537803612/job/149121674394"
+    },
+    {
+      "name": "container",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/longevitywxz/aftercare-agent-harness/actions/runs/48537803612/job/149121674765"
+    }
+  ]
+}
