@@ -7,7 +7,7 @@
 Inspectable support tickets with bounded role handoffs and human approval.
 
 [![本地体验](https://img.shields.io/badge/本地体验-无需密钥-236674?style=flat-square)](docs/quickstart.md)
-[![运行界面](https://img.shields.io/badge/运行界面-查看截图-455A64?style=flat-square)](#实际运行界面)
+[![操作演示](https://img.shields.io/badge/操作演示-查看动图-455A64?style=flat-square)](#操作演示)
 [![评测报告](https://img.shields.io/badge/评测报告-结果与失败样例-286857?style=flat-square)](docs/evaluation.md)
 [![Stars](https://img.shields.io/github/stars/longevitywxz/aftercare-agent-harness?style=flat-square&label=Stars&color=BD8734)](https://github.com/longevitywxz/aftercare-agent-harness/stargazers)
 [![CI](https://github.com/longevitywxz/aftercare-agent-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/longevitywxz/aftercare-agent-harness/actions/workflows/ci.yml)
@@ -17,21 +17,32 @@ Inspectable support tickets with bounded role handoffs and human approval.
 
 </div>
 
-![Aftercare 售后工单 Agent业务流程示意](docs/assets/cover.svg)
-
 **Aftercare 是一个帮助客服处理设备故障工单的系统。** 用户描述学习机或打印机故障，受理角色检查信息，研判角色查适用资料并提出建议；客服确认后再采纳。模型提出建议，业务程序控制状态和写回。
 
-- **本地体验：** 按[启动说明](docs/quickstart.md)运行，默认演示模式不需要模型密钥。
-- **业务重点：** 信息不全先追问；已确认做过的排查不重复建议；旧版本结果不覆盖新工单。
-- **执行重点：** 请求预算、事件幂等、失败状态与人工确认；外部调用结果未知时不盲目重试。
+## 操作演示
 
-## 实际运行界面
+**打印机提示纸张尺寸不匹配，客服如何跟进？** 提交工单后，先看后台给出的排查建议和手册出处。客服确认已检查实际装纸尺寸并保存，原工单从 v1 更新到 v2，建议仍待人工确认。
+
+![从打印机工单入队到核对手册、更新排查记录](docs/assets/demo.gif)
+
+约 13 秒 · 本地模拟模型 · SQLite 队列 · [查看原图](docs/assets/demo.gif) · [在本机复现](docs/quickstart.md) · [查看评测范围](docs/evaluation.md)
+
+<details>
+<summary>查看静态截图</summary>
 
 下图来自本项目的本地演示验收：创建工单、等待后台分析、保存已完成检查、查看安全执行轨迹。
 
 ![售后工单实际运行截图](docs/assets/screenshot.png)
 
+</details>
+
+- **本地体验：** 按[启动说明](docs/quickstart.md)运行，默认演示模式不需要模型密钥。
+- **业务重点：** 信息不全先追问；已确认做过的排查不重复建议；旧版本结果不覆盖新工单。
+- **执行重点：** 请求预算、事件幂等、失败状态与人工确认；外部调用结果未知时不盲目重试。
+
 ## 它解决什么问题
+
+![Aftercare 售后工单 Agent业务流程示意](docs/assets/cover.svg)
 
 | 业务中会遇到的问题 | 项目怎么处理 |
 | --- | --- |
