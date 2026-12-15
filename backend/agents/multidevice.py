@@ -248,7 +248,7 @@ class DeviceWorkflow:
                            "sourceIds": [ref.id for ref in refs]})
         return [ref.public() for ref in refs]
 
-    def gathered_history(self, ticket, role="diagnostician"):
+    def gathered_history(self, ticket, role="diagnostician", *, charged=False):
         # Leave the final reasoning call available if the history tool needs embedding and rerank.
         if self.budget.remaining_model_calls() < 3:
             return []
@@ -268,7 +268,8 @@ class DeviceWorkflow:
                         and (family == "learning" or row.connection_type == ticket.get("connectionType")))]
         if not allowed_ids:
             return []
-        self.budget.charge("tool", role, tool="search_approved_history")
+        if not charged:
+            self.budget.charge("tool", role, tool="search_approved_history")
         return self.search.search(ticket["description"], limit=1, owner=owner,
                                   budget=self.budget, allowed_ids=allowed_ids)
 
@@ -300,7 +301,15 @@ class DeviceWorkflow:
         if topic == "unknown":
             return {"output": self.output(state["facts"], [], needs_human=True)}
         packet = state.get("packet")
-        candidates = packet if packet is not None else self.candidates(state, "diagnostician")
+        context = {}
+        if self.settings.tool_transport != "native":
+            from .mcp_tools import packet as retrieve_packet
+            context = retrieve_packet(self, state["ticket"], topic)
+            candidates = context["find_approved_sources"]
+            self.budget.trace({"type": "evidence", "agent": "diagnostician", "status": "COMPLETED",
+                               "transport": self.settings.tool_transport, "sourceIds": [r["id"] for r in candidates]})
+        else:
+            candidates = packet if packet is not None else self.candidates(state, "diagnostician")
         if not candidates or self.budget.remaining_model_calls() < 1:
             return {"output": self.output(state["facts"], [], needs_human=True)}
         ticket = state["ticket"]
@@ -308,7 +317,9 @@ class DeviceWorkflow:
         use_card = self.variant == "two" and mode != "titles" and paper_memory.in_scope(ticket)
         memory = {}
         history = []
-        if use_card:
+        if context:
+            history = context["search_approved_history"]
+        elif use_card:
             self.budget.charge("tool", "diagnostician", tool="search_approved_history")
             with self.db.engine.connect() as conn:
                 memory = paper_memory.options(conn, ticket, mode)
@@ -326,16 +337,23 @@ class DeviceWorkflow:
             if memory else ""
         )
         suggested = [ref["id"] for ref in candidates if topic in CATALOG[ref["id"]].topics][:2]
+        from .skill_loader import load
+        instructions, entry = load(ticket, topic, self.settings.skill_mode)
+        if entry:
+            self.budget.trace(entry)
+        sop = context.get("get_diagnostic_sop")
+        if instructions:
+            instructions = "\n" + instructions
         choice = self.ask("diagnostician",
                           "你负责研判。只选真正适用于当前问题的一到两条依据 ID。"
                           "只有历史经验而没有适用的排查手册，或仍有设备安全风险时 needsHuman 为 true。"
                           "needsHuman 表示缺乏可提供的安全排查建议，或必须由专业人员介入；不表示尚未确定根因。"
                           "当当前型号有直接适用的非危险排查手册、没有设备安全风险且能给出操作建议时，needsHuman 应为 false。"
                           "例如适用手册指导记录 WLAN 报告或核对应用版本时，可以先建议排查，不因根因未知直接转人工。"
-                          "ids 只能从 sources 中选，不能自造。所有建议仍由客服确认，不代表确认根因。" + memory_instruction,
-                          {"ticket": self.model_ticket(ticket), "topic": topic,
+                          "ids 只能从 sources 中选，不能自造。所有建议仍由客服确认，不代表确认根因。" + memory_instruction + instructions,
+                          {"ticket": context.get("get_ticket_snapshot") or self.model_ticket(ticket), "topic": topic,
                            "sources": self.short_packet(candidates),
-                           "history": history_input},
+                           "history": history_input, **({"sop": sop["content"]} if sop else {})},
                           contract, lambda: {"ids": suggested, "needsHuman": topic == "hardware",
                                              **({"historyIds": []} if memory else {})})
         refs = self.choose(choice.ids, candidates, topic)
@@ -351,6 +369,9 @@ class DeviceWorkflow:
             history = list({item["id"]: item for row in selected for item in row["evidence"]}.values())
         output = self.output(state["facts"], refs, needs_human=choice.needsHuman or topic == "hardware",
                              history=history if refs else [])
+        if sop:
+            output["skill"] = {k: sop[k] for k in ("key", "title", "version", "hash")}
+            output["plan"].update(skillKey=sop["key"], skillVersion=sop["version"])
         if checks:
             output["plan"]["historyChecks"] = checks
         return {"output": output}

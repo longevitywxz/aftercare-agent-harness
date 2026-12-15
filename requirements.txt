@@ -11,3 +11,4 @@ python-dotenv>=1,<2
 numpy>=2,<3
 pymysql>=1,<2
 pymilvus>=2.5,<3
+mcp>=1.30,<2

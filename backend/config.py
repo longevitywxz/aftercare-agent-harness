@@ -41,6 +41,19 @@ class Settings:
     max_tool_calls: int = 10
     lease_seconds: int = 150
 
+    tool_transport: str = "native"
+    skill_mode: str = "off"
+    mcp_timeout_seconds: int = 15
+
+    def __post_init__(self):
+        if self.tool_transport not in ("native", "direct", "mcp") or self.skill_mode not in ("off", "all", "routed"):
+            raise ValueError("Invalid tool transport or skill mode")
+        if self.mcp_timeout_seconds <= 0:
+            raise ValueError("MCP timeout must be positive")
+        if self.tool_transport != "native" or self.skill_mode != "off":
+            if self.workflow_variant != "two" or self.paper_memory_mode != "titles":
+                raise ValueError("Use two roles with titles for MCP/Skills")
+
     def profile(self):
         names = (
             "model_mode",
@@ -68,6 +81,9 @@ class Settings:
                           catalog=catalog_signature())
             if self.paper_memory_mode != "titles":
                 values["paper_memory_mode"] = self.paper_memory_mode
+        if self.tool_transport != "native" or self.skill_mode != "off":
+            values.update(tool_transport=self.tool_transport, skill_mode=self.skill_mode,
+                          mcp_timeout_seconds=self.mcp_timeout_seconds)
         return hashlib.sha256(json.dumps(values, sort_keys=True).encode()).hexdigest()
 
     @classmethod

@@ -4,6 +4,9 @@ services:
     environment:
       HMX_MODEL_MODE: "demo"
       HMX_WORKFLOW_VARIANT: "two"
+      HMX_TOOL_TRANSPORT: "${HMX_TOOL_TRANSPORT:-native}"
+      HMX_SKILL_MODE: "${HMX_SKILL_MODE:-off}"
+      HMX_MCP_TIMEOUT_SECONDS: "${HMX_MCP_TIMEOUT_SECONDS:-15}"
       HMX_DATABASE_URL: "sqlite:////srv/app/data/workorders.sqlite"
       HMX_JWT_SECRET: "${APP_JWT_SECRET:?Set a random APP_JWT_SECRET}"
       HMX_PASSWORD: "${DEMO_PASSWORD:?Set DEMO_PASSWORD}"
@@ -30,6 +33,9 @@ services:
     environment:
       HMX_MODEL_MODE: "demo"
       HMX_WORKFLOW_VARIANT: "two"
+      HMX_TOOL_TRANSPORT: "${HMX_TOOL_TRANSPORT:-native}"
+      HMX_SKILL_MODE: "${HMX_SKILL_MODE:-off}"
+      HMX_MCP_TIMEOUT_SECONDS: "${HMX_MCP_TIMEOUT_SECONDS:-15}"
       HMX_DATABASE_URL: "sqlite:////srv/app/data/workorders.sqlite"
       HMX_JWT_SECRET: "${APP_JWT_SECRET:?Set a random APP_JWT_SECRET}"
       HMX_PASSWORD: "${DEMO_PASSWORD:?Set DEMO_PASSWORD}"
