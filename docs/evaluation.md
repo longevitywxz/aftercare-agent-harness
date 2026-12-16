@@ -50,5 +50,5 @@ Trace 中的调用次数、耗时和失败阶段帮助排障，不是回答质�
 
 ## 开源验证
 
-pytest 69项通过；干净GitHub Linux环境通过，包含Milvus SDK适配测试。测试数量不是独立模型业务题数量。
-[GitHub Linux 实际运行](https://github.com/longevitywxz/aftercare-agent-harness/actions/runs/48537803612)测试与容器检查均成功，验证提交为`b6227c11c2b208aa553d63fc7464362e3e5846d2`。后续仅更新文档和结果记录。
+首次发布时 pytest 69 项通过；干净GitHub Linux环境通过，包含Milvus SDK适配测试。测试数量不是独立模型业务题数量。
+[GitHub Linux 实际运行](https://github.com/longevitywxz/aftercare-agent-harness/actions/runs/48537803612)测试与容器检查均成功，验证提交为`b6227c11c2b208aa553d63fc7464362e3e5846d2`。MCP 接入后另有 [86 项测试及五组脚本回放](mcp-skills.md)。

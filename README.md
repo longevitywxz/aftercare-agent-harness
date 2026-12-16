@@ -1,25 +1,8 @@
-<div align="center">
+# 多品类终端设备售后诊断 Agent · Aftercare
 
-# Aftercare 售后工单 Agent
+[作品集](https://github.com/longevitywxz/rag-agent-portfolio) · [操作演示](#操作演示) · [本地运行](docs/quickstart.md) · [架构](docs/architecture.md) · [评测](docs/evaluation.md) · [CI](https://github.com/longevitywxz/aftercare-agent-harness/actions/workflows/ci.yml) · [MIT](LICENSE)
 
-**受理与研判 · 异步处理 · 失败恢复 · 人工采纳**
-
-Inspectable support tickets with bounded role handoffs and human approval.
-
-[![本地体验](https://img.shields.io/badge/本地体验-无需密钥-236674?style=flat-square)](docs/quickstart.md)
-[![操作演示](https://img.shields.io/badge/操作演示-查看动图-455A64?style=flat-square)](#操作演示)
-[![评测报告](https://img.shields.io/badge/评测报告-结果与失败样例-286857?style=flat-square)](docs/evaluation.md)
-[![Stars](https://img.shields.io/github/stars/longevitywxz/aftercare-agent-harness?style=flat-square&label=Stars&color=BD8734)](https://github.com/longevitywxz/aftercare-agent-harness/stargazers)
-[![CI](https://github.com/longevitywxz/aftercare-agent-harness/actions/workflows/ci.yml/badge.svg)](https://github.com/longevitywxz/aftercare-agent-harness/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-487867?style=flat-square)](LICENSE)
-
-[快速开始](docs/quickstart.md) · [架构与目录](docs/architecture.md) · [评测与限制](docs/evaluation.md) · [版本下载](https://github.com/longevitywxz/aftercare-agent-harness/releases) · [反馈问题](https://github.com/longevitywxz/aftercare-agent-harness/issues)
-
-</div>
-
-**Aftercare 是一个帮助客服处理设备故障工单的系统。** 用户描述学习机或打印机故障，受理角色检查信息，研判角色查适用资料并提出建议；客服确认后再采纳。模型提出建议，业务程序控制状态和写回。
-
-**[MCP 与 Skills · 接入说明和五组回放](docs/mcp-skills.md)**　可选启用 4 个只读工具，按设备和症状加载 3 类排障 Skill。下方动图使用原生离线流程。
+面向学习机和联网打印机售后。用户提交故障，后台检查缺失信息、查询适用资料，将建议和依据写回原工单。客服确认后才能采纳和派单。
 
 ## 操作演示
 
@@ -38,22 +21,37 @@ Inspectable support tickets with bounded role handoffs and human approval.
 
 </details>
 
-- **本地体验：** 按[启动说明](docs/quickstart.md)运行，默认演示模式不需要模型密钥。
-- **业务重点：** 信息不全先追问；已确认做过的排查不重复建议；旧版本结果不覆盖新工单。
-- **执行重点：** 请求预算、事件幂等、失败状态与人工确认；外部调用结果未知时不盲目重试。
+## 从建单到写回
 
-## 它解决什么问题
+1. **建单**　[工单服务](backend/tickets/)在同一事务保存工单与 Outbox 事件，提交后即可返回工单号。默认用 SQLite 演示，外部 MySQL、Kafka 和 Milvus 需另行配置。
+2. **诊断**　[工作流](backend/agents/workflow.py)通过 LangGraph State 传递受理结果。信息不足时等待补充，信息齐全后按设备范围查资料、生成建议。
+3. **工具与技能**　默认走原生调用。可选 [4 个只读 MCP 工具](backend/agents/mcp_tools.py)查询工单快照、手册、SOP 和审核经验。[Skill 加载器](backend/agents/skill_loader.py)按需选择打印机网络、纸张或学习机播放排障说明。
+4. **恢复与写回**　[执行控制](backend/analysis/runtime.py)检查调用预算、租约和工单版本。外部调用结果不明时暂停自动重发，等待人工确认。旧版本结果无法覆盖新工单。
 
-![Aftercare 售后工单 Agent业务流程示意](docs/assets/cover.svg)
+<details>
+<summary>展开业务流程图</summary>
 
-| 业务中会遇到的问题 | 项目怎么处理 |
+![业务流程图](docs/assets/cover.svg)
+
+</details>
+
+## 评测与复现
+
+| 检查范围 | 结果与限制 |
 | --- | --- |
-| 客户描述不完整或更改了信息 | 受理检查缺项，补充或更正后形成新版本 |
-| 同一条消息重复投递 | 工单与Outbox同事务保存，按事件身份幂等处理 |
-| 模型重复建议用户已做过的检查 | 独立保存3种确认事实，经验候选与采纳前均复核 |
-| 模型输出额外字段或错误来源 | JSON Schema校验、资料适用范围与版本校验，不直接采用原始输出 |
-| 请求发出后进程崩溃或模型超时 | 持久记录调用阶段，未知结果不自动重发；保留明确处理入口 |
-| 模型建议被直接变成业务操作 | 客服确认后才采纳和派单，写回时再次核对版本 |
+| [公开版 Qwen 回归](docs/evaluation.md) | 固定 7 例通过数 1 → 5。账号问题仍过度转人工，驱动问题仍可能误判为网络故障。 |
+| [MCP 与 Skills 回放](docs/mcp-skills.md) | 5 组脚本模型各通过 24/24。全量改为按需加载后，Skill 正文从 16,460 降至 3,592 字符。未测真实 Token 费用。 |
+| [历史双角色对照](docs/evaluation.md) | 本地 Qwen、24 张合成工单，单角色 6/24 → 双角色 19/24，Chat 调用 21 → 31 次。 |
+| 手册范围过滤 | 11 段手册、20 条标注查询，平均 Recall@3 从 82.5% 升至 95.0%，超范围候选从 22 条降至 0 条。 |
+| 消息回放 | MySQL 和 Kafka 上模拟 1 万张工单，2,000 条重复投递未触发额外提取，500 条过期事件被拦截。提取器使用替身。 |
+
+安装依赖后，在仓库根目录检查工具隔离、技能路由和异常恢复，无需模型密钥。
+
+```sh
+python -m pytest -q tests/test_mcp_skills.py tests/test_recovery.py
+```
+
+[评分口径与失败记录](docs/evaluation.md) · [完整测试目录](tests/)
 
 ## 快速开始
 
@@ -76,44 +74,7 @@ python -m scripts.serve_frontend --port 5174 --api-port 18083
 
 打开 **http://127.0.0.1:5174**。本机演示账号 `user`，密码 `demo-password`；部署前按说明修改。默认Compose使用SQLite，外部Kafka/MySQL/Milvus需要另配。
 
-## 架构与技术栈
-
-```mermaid
-flowchart LR
-    A[录入故障] --> B[工单与Outbox]
-    B --> C[独立Worker]
-    C --> D[受理角色：事实与缺项]
-    D --> E[研判角色：资料与建议]
-    E --> F[来源、版本与动作校验]
-    F --> G[回写建议，客服确认]
-```
-
-| 部分 | 实现 |
-| --- | --- |
-| 前端与接口 | 独立 HTML/CSS/JavaScript，FastAPI、Pydantic |
-| 角色协作 | LangGraph共享State；单/双角色对照，默认受理与研判 |
-| Harness | 持久请求预算、输出校验、执行租约、不确定调用与失败恢复 |
-| 资料与经验 | 设备适用范围过滤、Milvus适配、已审核历史经验；Memory Wiki可选 |
-| 业务与异步 | SQLAlchemy、SQLite/MySQL、事务Outbox、Kafka适配与事件幂等 |
-| 交付 | pytest、GitHub Actions、Docker、独立API/Worker/前端 |
-
-双角色在图内通过State交接，Kafka负责业务事件，不使用A2A。默认工作流的资料工具由节点调用；不把每个步骤都描述为模型自主选工具。[详细取舍](docs/architecture.md)
-
-## 评测结果，连同失败一起公开
-
-| 检查 | 修改前 | 修改后 |
-| --- | --- | --- |
-| 固定7例真实Qwen任务回归 | 1/7 | 5/7，仍有2例失败 |
-| 64种确定性动作组合中的冗余已确认动作 | 48 | 0；不是模型理解准确率 |
-| 程序检查 | — | 69项通过 |
-| 干净环境交付 | — | GitHub Linux测试、镜像构建与启动健康检查通过 |
-
-仍失败的两例：**账号问题过度转人工、驱动问题误分为网络问题**。小样本单轮结果不证明普遍提升，也没有把同时修改的多个因素分开归因。
-历史角色对照、基础设施压测和Memory Wiki实验单独列出，不混成当前版本成绩。
-
-→ [查看前后结果、失败样例、费用与评分口径](docs/evaluation.md)
-
-## 从哪个文件开始读
+## 代码目录
 
 | 目录 | 负责什么 |
 | --- | --- |
