@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      RAG_MODE: offline
+      HMX_MODEL_MODE: demo
       HMX_PROVIDER_REQUESTS_ALLOWED: "false"
     steps:
       - uses: actions/checkout@v4
@@ -31,7 +31,7 @@ jobs:
       - run: docker build -t aftercare-agent-harness-web:ci frontend
       - name: Start API image and check health
         run: |
-          docker run -d --name smoke-api -p 127.0.0.1:18083:8000 -e RAG_MODE=offline -e HMX_MODEL_MODE=demo -e APP_JWT_SECRET=ci-only-not-a-real-deployment-secret aftercare-agent-harness:ci
+          docker run -d --name smoke-api -p 127.0.0.1:18083:8000 -e HMX_MODEL_MODE=demo -e HMX_JWT_SECRET=ci-only-not-a-real-deployment-secret aftercare-agent-harness:ci
           python - <<'PY'
           import time, urllib.request
           for attempt in range(30):
